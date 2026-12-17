@@ -50,6 +50,13 @@
         ],
         "tests": [
             {
+                "id": "ef-set",
+                "name": "EF SET",
+                "taken": "Dec 2026",
+                "score": 75,
+                "over": 100
+            },
+            {
                 "id": "toefl-ibt",
                 "name": "TOEFL iBT",
                 "taken": "Jun 2022",
