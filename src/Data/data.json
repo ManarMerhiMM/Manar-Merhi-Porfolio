@@ -268,6 +268,20 @@
     ],
     "projects": [
         {
+            "id": "escort-baby-eagle",
+            "title": "Escort Baby Eagle",
+            "description": "A top-down zombie shooter inspired by Resident Evil 4, where players control Leon, fight through three levels of increasingly challenging zombies, and protect Ashley before facing a final boss. Features multiple enemy types, unique attack patterns, ammunition management, and survival mechanics.",
+            "skills": [
+                "Python",
+                "Game Programming",
+                "Desktop Application Development"
+            ],
+            "url": "https://github.com/ManarMerhiMM/Escort-Baby-Eagle",
+            "startDate": "Dec 2026",
+            "endDate": "Dec 2026",
+            "priority": true
+        },
+        {
             "id": "rhu-course-flow",
             "title": "RHU Course Flow",
             "description": "AI-powered course registration assistant that builds conflict-free schedules from a student’s study plan and preferences, then sends them to the advisor for approval and automatic confirmation or feedback emails.",
